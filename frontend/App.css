@@ -1,0 +1,48 @@
+*, *:before, *:after {
+    box-sizing: border-box;
+}
+
+p, a, span, h1, h2, h3, h4, h5, h6 {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.app {
+    width: 100%;
+    max-width: 300px;
+}
+
+.title {
+    margin-bottom: 20px;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.me {
+    width: 100%;
+}
+
+.friend {
+    width: 100%;
+    text-align: end;
+    margin-bottom: 20px;
+}
+
+.input {
+    width: 100%;
+}
+
+.footer {
+    width: 100%;
+}
+
+.form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
